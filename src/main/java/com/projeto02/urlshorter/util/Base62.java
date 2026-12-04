@@ -2,8 +2,7 @@ package com.projeto02.urlshorter.util;
 
 public class Base62 {
 
-    private static final String ALFABETO_BASE_62 =
-            "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    private static final String ALFABETO_BASE_62 = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
     private static final int BASE = ALFABETO_BASE_62.length();
 
     // numero (id do banco) -> codigo curto
